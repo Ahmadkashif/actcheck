@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Hill Street Bakery: order bread for pickup</title>
+  <meta name="viewport" content="width=device-width, maximum-scale=1">
+  <meta http-equiv="refresh" content="300">
+  <style>
+    .cart-icon { width: 24px; height: 24px; }
+    .popup { display: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="/"><img src="logo.png"></a>
+    <button class="cart-icon"><img src="cart.svg" alt=""></button>
+    <button aria-label="Submit form">Order now</button>
+  </header>
+  <main>
+    <h1>Order bread for pickup</h1>
+    <img src="loaves.jpg" alt="Three round loaves on a wooden board">
+    <img src="line.png" alt="">
+    <p style="line-height: 1.1 !important; max-width: 420px">Order by six in the evening and your bread is ready at eight the next morning. We bake every day except Monday, and we keep orders until noon.</p>
+    <p lang="frr-FR">Hüt gift dat Swartbroot.</p>
+    <p lang="french">Le pain du jour est au levain.</p>
+    <form action="/order">
+      <label for="who">Your name</label> <input id="who" autocomplete="full-name">
+      <label for="mail">Email</label> <input id="mail" type="email" autocomplete="email">
+      Phone <input type="tel" autocomplete="tel">
+      <div role="checkbox" tabindex="0">Slice it for me</div>
+      <div role="buton" tabindex="0">Add another loaf</div>
+      <button type="submit">Send order</button>
+    </form>
+    <table>
+      <tr><th>Loaf</th><th>Price</th><th>Weight</th></tr>
+      <tr><td>Rye</td><td>4.50</td></tr>
+      <tr><td>Sourdough</td><td>5.00</td></tr>
+    </table>
+    <div aria-hidden="true"><a href="/offers">Offers</a></div>
+    <a href="/allergy">Read more</a>
+    <div class="popup"><button></button></div>
+  </main>
+</body>
+</html>

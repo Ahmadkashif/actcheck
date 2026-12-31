@@ -1,0 +1,2370 @@
+{
+ "code": {
+  "cases.py": "32518aa0e3f1ab5d2ee8278ed9ea9ee89a4f206278c1a8fedf3723b8b0f01df7",
+  "page.py": "c1355fda21d255191482055f2fcec61eb9de7c500c7a0368540eb5dd5a3bc4e5",
+  "roles.py": "bb8a4a613a9252c1ad769012faec54c50d2a6b0582baa745386b349d2f33b061",
+  "rules.py": "c6b64474efd5eca902b4bb85c7dcebf07e1c585a2770adeb7dba3fd973f2a410",
+  "score.py": "6fc8dfbcb22f305566d8d4e04090a48a5c90a83745973e631161af56ca3d0941",
+  "tables.py": "f08ca0f74330e305e8fe46e018cbf61381a36c1693fa296843a7ded40f90f7b4",
+  "aria.json": "c8ed2ee3bb51a7cf9e6c68bf8044dac6f5c1a60164d9872103689f293f2153f6",
+  "languages.txt": "2f55ed3300e7b5a29261c79d8da6a1905c5603208c0a12f081a0c0f88a8bfb2d"
+ },
+ "halves": {
+  "dev": {
+   "examples": 349,
+   "failing": 108,
+   "exact": 308,
+   "all": {
+    "actcheck": {
+     "right": 308,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 41,
+     "silent": 0
+    },
+    "@accesslint/core": {
+     "right": 204,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 145
+    },
+    "Alfa (semi-automated)": {
+     "right": 287,
+     "missed": 4,
+     "false alarm": 5,
+     "asked": 1,
+     "silent": 52
+    },
+    "Alfa (fully automated)": {
+     "right": 274,
+     "missed": 4,
+     "false alarm": 5,
+     "asked": 14,
+     "silent": 52
+    },
+    "Axe-core": {
+     "right": 277,
+     "missed": 3,
+     "false alarm": 1,
+     "asked": 5,
+     "silent": 63
+    },
+    "Axe DevTools Pro": {
+     "right": 302,
+     "missed": 3,
+     "false alarm": 1,
+     "asked": 5,
+     "silent": 38
+    },
+    "ember-template-lint": {
+     "right": 76,
+     "missed": 15,
+     "false alarm": 20,
+     "asked": 23,
+     "silent": 215
+    },
+    "Equal Access Accessibility Checker": {
+     "right": 231,
+     "missed": 13,
+     "false alarm": 4,
+     "asked": 6,
+     "silent": 95
+    },
+    "QualWeb": {
+     "right": 263,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 86
+    },
+    "SortSite": {
+     "right": 310,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 39
+    },
+    "Total Validator (+Browser)": {
+     "right": 297,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 2,
+     "silent": 50
+    },
+    "Total Validator": {
+     "right": 290,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 9,
+     "silent": 50
+    },
+    "Trusted Tester": {
+     "right": 49,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 300
+    },
+    "UsableNet AQA - WCAG 2.2 AA Auto": {
+     "right": 244,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 1,
+     "silent": 104
+    },
+    "UsableNet AQA - WCAG 2.2 AA Semi-auto": {
+     "right": 303,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 46
+    },
+    "Webmate Accessibility Workbench": {
+     "right": 314,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 8,
+     "silent": 27
+    },
+    "Always says it is fine": {
+     "right": 241,
+     "missed": 108,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 0
+    }
+   },
+   "clear": {
+    "actcheck": {
+     "right": 296,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 3,
+     "silent": 0
+    },
+    "@accesslint/core": {
+     "right": 204,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 95
+    },
+    "Alfa (semi-automated)": {
+     "right": 272,
+     "missed": 4,
+     "false alarm": 5,
+     "asked": 1,
+     "silent": 17
+    },
+    "Alfa (fully automated)": {
+     "right": 272,
+     "missed": 4,
+     "false alarm": 5,
+     "asked": 1,
+     "silent": 17
+    },
+    "Axe-core": {
+     "right": 277,
+     "missed": 3,
+     "false alarm": 1,
+     "asked": 5,
+     "silent": 13
+    },
+    "Axe DevTools Pro": {
+     "right": 277,
+     "missed": 3,
+     "false alarm": 1,
+     "asked": 5,
+     "silent": 13
+    },
+    "ember-template-lint": {
+     "right": 63,
+     "missed": 10,
+     "false alarm": 19,
+     "asked": 18,
+     "silent": 189
+    },
+    "Equal Access Accessibility Checker": {
+     "right": 231,
+     "missed": 13,
+     "false alarm": 4,
+     "asked": 6,
+     "silent": 45
+    },
+    "QualWeb": {
+     "right": 263,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 36
+    },
+    "SortSite": {
+     "right": 299,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 0
+    },
+    "Total Validator (+Browser)": {
+     "right": 297,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 2,
+     "silent": 0
+    },
+    "Total Validator": {
+     "right": 290,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 9,
+     "silent": 0
+    },
+    "Trusted Tester": {
+     "right": 11,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 288
+    },
+    "UsableNet AQA - WCAG 2.2 AA Auto": {
+     "right": 244,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 1,
+     "silent": 54
+    },
+    "UsableNet AQA - WCAG 2.2 AA Semi-auto": {
+     "right": 263,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 36
+    },
+    "Webmate Accessibility Workbench": {
+     "right": 271,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 8,
+     "silent": 20
+    },
+    "Always says it is fine": {
+     "right": 210,
+     "missed": 89,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 0
+    }
+   },
+   "meaning": {
+    "actcheck": {
+     "right": 12,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 38,
+     "silent": 0
+    },
+    "@accesslint/core": {
+     "right": 0,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 50
+    },
+    "Alfa (semi-automated)": {
+     "right": 15,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 35
+    },
+    "Alfa (fully automated)": {
+     "right": 2,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 13,
+     "silent": 35
+    },
+    "Axe-core": {
+     "right": 0,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 50
+    },
+    "Axe DevTools Pro": {
+     "right": 25,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 25
+    },
+    "ember-template-lint": {
+     "right": 13,
+     "missed": 5,
+     "false alarm": 1,
+     "asked": 5,
+     "silent": 26
+    },
+    "Equal Access Accessibility Checker": {
+     "right": 0,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 50
+    },
+    "QualWeb": {
+     "right": 0,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 50
+    },
+    "SortSite": {
+     "right": 11,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 39
+    },
+    "Total Validator (+Browser)": {
+     "right": 0,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 50
+    },
+    "Total Validator": {
+     "right": 0,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 50
+    },
+    "Trusted Tester": {
+     "right": 38,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 12
+    },
+    "UsableNet AQA - WCAG 2.2 AA Auto": {
+     "right": 0,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 50
+    },
+    "UsableNet AQA - WCAG 2.2 AA Semi-auto": {
+     "right": 40,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 10
+    },
+    "Webmate Accessibility Workbench": {
+     "right": 43,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 7
+    },
+    "Always says it is fine": {
+     "right": 31,
+     "missed": 19,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 0
+    }
+   },
+   "clear_examples": 299,
+   "clear_failing": 89,
+   "rules": {
+    "97a4e1": {
+     "actcheck": {
+      "right": 9,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 9,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "e086e5": {
+     "actcheck": {
+      "right": 13,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 13,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "59796f": {
+     "actcheck": {
+      "right": 8,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 8,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "c487ae": {
+     "actcheck": {
+      "right": 14,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 14,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "7d6734": {
+     "actcheck": {
+      "right": 2,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 2,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "8fc3b6": {
+     "actcheck": {
+      "right": 7,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 5,
+      "missed": 2,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "ffd0e9": {
+     "actcheck": {
+      "right": 4,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 4,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "m6b1q3": {
+     "actcheck": {
+      "right": 3,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 3,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "cae760": {
+     "actcheck": {
+      "right": 5,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 5,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "2t702h": {
+     "actcheck": {
+      "right": 9,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 0,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 9
+     }
+    },
+    "23a2a8": {
+     "actcheck": {
+      "right": 10,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 10,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "46ca7f": {
+     "actcheck": {
+      "right": 3,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 3,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "674b10": {
+     "actcheck": {
+      "right": 6,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 6,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "6a7281": {
+     "actcheck": {
+      "right": 11,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 10,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 1,
+      "silent": 0
+     }
+    },
+    "5f99a7": {
+     "actcheck": {
+      "right": 1,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 1,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "4e8ab6": {
+     "actcheck": {
+      "right": 8,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 8,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "kb1m8s": {
+     "actcheck": {
+      "right": 4,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 0,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 4
+     }
+    },
+    "5c01ea": {
+     "actcheck": {
+      "right": 10,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 10,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "ff89c9": {
+     "actcheck": {
+      "right": 8,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 8,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "bc4a75": {
+     "actcheck": {
+      "right": 14,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 14,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "b5c3f8": {
+     "actcheck": {
+      "right": 2,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 2,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "bf051a": {
+     "actcheck": {
+      "right": 3,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 3,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "de46e4": {
+     "actcheck": {
+      "right": 8,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 8,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "2779a5": {
+     "actcheck": {
+      "right": 7,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 1,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 8,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "bc659a": {
+     "actcheck": {
+      "right": 5,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 5,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "bisz58": {
+     "actcheck": {
+      "right": 8,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 8,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "b4f0c3": {
+     "actcheck": {
+      "right": 7,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 7,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "24afc2": {
+     "actcheck": {
+      "right": 10,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 10,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "9e45ec": {
+     "actcheck": {
+      "right": 10,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 10,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "78fd32": {
+     "actcheck": {
+      "right": 10,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 10,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "73f2c2": {
+     "actcheck": {
+      "right": 12,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 12,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "a25f45": {
+     "actcheck": {
+      "right": 9,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 9,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "d0f69e": {
+     "actcheck": {
+      "right": 12,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 9,
+      "missed": 1,
+      "false alarm": 0,
+      "asked": 2,
+      "silent": 0
+     }
+    },
+    "6cfa84": {
+     "actcheck": {
+      "right": 7,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 1,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 7,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 1,
+      "silent": 0
+     }
+    },
+    "307n5z": {
+     "actcheck": {
+      "right": 8,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 8,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "akn7bn": {
+     "actcheck": {
+      "right": 5,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 1,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 5,
+      "missed": 0,
+      "false alarm": 1,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "2ee8b8": {
+     "actcheck": {
+      "right": 24,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 23,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 1,
+      "silent": 0
+     }
+    },
+    "c4a8a4": {
+     "actcheck": {
+      "right": 0,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 5,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 0,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 5
+     }
+    },
+    "qt1vmo": {
+     "actcheck": {
+      "right": 3,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 2,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 0,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 5
+     }
+    },
+    "b49b2e": {
+     "actcheck": {
+      "right": 2,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 8,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 0,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 10
+     }
+    },
+    "cc0f0a": {
+     "actcheck": {
+      "right": 3,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 6,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 0,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 9
+     }
+    },
+    "aizyf1": {
+     "actcheck": {
+      "right": 2,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 6,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 0,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 8
+     }
+    },
+    "5effbb": {
+     "actcheck": {
+      "right": 2,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 11,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 0,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 13
+     }
+    }
+   },
+   "lead": {
+    "actcheck": [
+     0.0,
+     0.0
+    ],
+    "@accesslint/core": [
+     14.1,
+     48.1
+    ],
+    "Alfa (semi-automated)": [
+     1.1,
+     17.7
+    ],
+    "Alfa (fully automated)": [
+     1.1,
+     17.6
+    ],
+    "Axe-core": [
+     1.1,
+     13.8
+    ],
+    "Axe DevTools Pro": [
+     0.9,
+     14.0
+    ],
+    "ember-template-lint": [
+     68.7,
+     86.3
+    ],
+    "Equal Access Accessibility Checker": [
+     10.6,
+     34.4
+    ],
+    "QualWeb": [
+     2.0,
+     21.3
+    ],
+    "SortSite": [
+     -2.4,
+     0.0
+    ],
+    "Total Validator (+Browser)": [
+     -1.1,
+     0.0
+    ],
+    "Total Validator": [
+     0.0,
+     4.6
+    ],
+    "Trusted Tester": [
+     89.1,
+     99.3
+    ],
+    "UsableNet AQA - WCAG 2.2 AA Auto": [
+     3.1,
+     34.5
+    ],
+    "UsableNet AQA - WCAG 2.2 AA Semi-auto": [
+     0.4,
+     22.3
+    ],
+    "Webmate Accessibility Workbench": [
+     1.1,
+     17.5
+    ],
+    "Always says it is fine": [
+     23.8,
+     33.4
+    ]
+   },
+   "wrong": [],
+   "unsure": [
+    {
+     "rule": "akn7bn",
+     "title": "Inapplicable Example 6",
+     "expected": "inapplicable",
+     "why": "Not sure (pass): a script on this page changes it, and scripts are not run",
+     "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/akn7bn/c88fcaf4d90e2156de75a1cdad8734a3d75c49e4.html"
+    },
+    {
+     "rule": "6cfa84",
+     "title": "Passed Example 4",
+     "expected": "passed",
+     "why": "The Tab key reaches something in here that screen readers can't see, but a script may move the focus on",
+     "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/6cfa84/d343bc6a2877b62d80153453c3781debc33e0b1d.html"
+    },
+    {
+     "rule": "2779a5",
+     "title": "Failed Example 6",
+     "expected": "failed",
+     "why": "Not sure (fail): a script on this page changes it, and scripts are not run",
+     "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/2779a5/9c5eeb535181f3709e13b548a04b9d0054532cdd.html"
+    }
+   ]
+  },
+  "test": {
+   "examples": 326,
+   "failing": 116,
+   "exact": 294,
+   "all": {
+    "actcheck": {
+     "right": 294,
+     "missed": 4,
+     "false alarm": 1,
+     "asked": 27,
+     "silent": 0
+    },
+    "@accesslint/core": {
+     "right": 221,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 105
+    },
+    "Alfa (semi-automated)": {
+     "right": 283,
+     "missed": 0,
+     "false alarm": 2,
+     "asked": 1,
+     "silent": 40
+    },
+    "Alfa (fully automated)": {
+     "right": 280,
+     "missed": 0,
+     "false alarm": 2,
+     "asked": 4,
+     "silent": 40
+    },
+    "Axe-core": {
+     "right": 278,
+     "missed": 5,
+     "false alarm": 1,
+     "asked": 1,
+     "silent": 41
+    },
+    "Axe DevTools Pro": {
+     "right": 299,
+     "missed": 5,
+     "false alarm": 1,
+     "asked": 2,
+     "silent": 19
+    },
+    "ember-template-lint": {
+     "right": 76,
+     "missed": 14,
+     "false alarm": 31,
+     "asked": 18,
+     "silent": 187
+    },
+    "Equal Access Accessibility Checker": {
+     "right": 241,
+     "missed": 10,
+     "false alarm": 4,
+     "asked": 4,
+     "silent": 67
+    },
+    "QualWeb": {
+     "right": 269,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 57
+    },
+    "SortSite": {
+     "right": 300,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 26
+    },
+    "Total Validator (+Browser)": {
+     "right": 289,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 4,
+     "silent": 33
+    },
+    "Total Validator": {
+     "right": 282,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 11,
+     "silent": 33
+    },
+    "Trusted Tester": {
+     "right": 44,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 282
+    },
+    "UsableNet AQA - WCAG 2.2 AA Auto": {
+     "right": 249,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 4,
+     "silent": 73
+    },
+    "UsableNet AQA - WCAG 2.2 AA Semi-auto": {
+     "right": 291,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 35
+    },
+    "Webmate Accessibility Workbench": {
+     "right": 294,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 5,
+     "silent": 27
+    },
+    "Always says it is fine": {
+     "right": 210,
+     "missed": 116,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 0
+    }
+   },
+   "clear": {
+    "actcheck": {
+     "right": 284,
+     "missed": 4,
+     "false alarm": 1,
+     "asked": 4,
+     "silent": 0
+    },
+    "@accesslint/core": {
+     "right": 221,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 72
+    },
+    "Alfa (semi-automated)": {
+     "right": 279,
+     "missed": 0,
+     "false alarm": 2,
+     "asked": 1,
+     "silent": 11
+    },
+    "Alfa (fully automated)": {
+     "right": 279,
+     "missed": 0,
+     "false alarm": 2,
+     "asked": 1,
+     "silent": 11
+    },
+    "Axe-core": {
+     "right": 278,
+     "missed": 5,
+     "false alarm": 1,
+     "asked": 1,
+     "silent": 8
+    },
+    "Axe DevTools Pro": {
+     "right": 278,
+     "missed": 5,
+     "false alarm": 1,
+     "asked": 1,
+     "silent": 8
+    },
+    "ember-template-lint": {
+     "right": 66,
+     "missed": 10,
+     "false alarm": 28,
+     "asked": 13,
+     "silent": 176
+    },
+    "Equal Access Accessibility Checker": {
+     "right": 241,
+     "missed": 10,
+     "false alarm": 4,
+     "asked": 4,
+     "silent": 34
+    },
+    "QualWeb": {
+     "right": 269,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 24
+    },
+    "SortSite": {
+     "right": 293,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 0
+    },
+    "Total Validator (+Browser)": {
+     "right": 289,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 4,
+     "silent": 0
+    },
+    "Total Validator": {
+     "right": 282,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 11,
+     "silent": 0
+    },
+    "Trusted Tester": {
+     "right": 15,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 278
+    },
+    "UsableNet AQA - WCAG 2.2 AA Auto": {
+     "right": 249,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 4,
+     "silent": 40
+    },
+    "UsableNet AQA - WCAG 2.2 AA Semi-auto": {
+     "right": 262,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 31
+    },
+    "Webmate Accessibility Workbench": {
+     "right": 272,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 5,
+     "silent": 16
+    },
+    "Always says it is fine": {
+     "right": 186,
+     "missed": 107,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 0
+    }
+   },
+   "meaning": {
+    "actcheck": {
+     "right": 10,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 23,
+     "silent": 0
+    },
+    "@accesslint/core": {
+     "right": 0,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 33
+    },
+    "Alfa (semi-automated)": {
+     "right": 4,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 29
+    },
+    "Alfa (fully automated)": {
+     "right": 1,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 3,
+     "silent": 29
+    },
+    "Axe-core": {
+     "right": 0,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 33
+    },
+    "Axe DevTools Pro": {
+     "right": 21,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 1,
+     "silent": 11
+    },
+    "ember-template-lint": {
+     "right": 10,
+     "missed": 4,
+     "false alarm": 3,
+     "asked": 5,
+     "silent": 11
+    },
+    "Equal Access Accessibility Checker": {
+     "right": 0,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 33
+    },
+    "QualWeb": {
+     "right": 0,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 33
+    },
+    "SortSite": {
+     "right": 7,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 26
+    },
+    "Total Validator (+Browser)": {
+     "right": 0,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 33
+    },
+    "Total Validator": {
+     "right": 0,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 33
+    },
+    "Trusted Tester": {
+     "right": 29,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 4
+    },
+    "UsableNet AQA - WCAG 2.2 AA Auto": {
+     "right": 0,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 33
+    },
+    "UsableNet AQA - WCAG 2.2 AA Semi-auto": {
+     "right": 29,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 4
+    },
+    "Webmate Accessibility Workbench": {
+     "right": 22,
+     "missed": 0,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 11
+    },
+    "Always says it is fine": {
+     "right": 24,
+     "missed": 9,
+     "false alarm": 0,
+     "asked": 0,
+     "silent": 0
+    }
+   },
+   "clear_examples": 293,
+   "clear_failing": 107,
+   "rules": {
+    "97a4e1": {
+     "actcheck": {
+      "right": 8,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 8,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "e086e5": {
+     "actcheck": {
+      "right": 9,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 9,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "59796f": {
+     "actcheck": {
+      "right": 4,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 4,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "c487ae": {
+     "actcheck": {
+      "right": 14,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 14,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "7d6734": {
+     "actcheck": {
+      "right": 8,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 8,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "8fc3b6": {
+     "actcheck": {
+      "right": 11,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 7,
+      "missed": 4,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "ffd0e9": {
+     "actcheck": {
+      "right": 10,
+      "missed": 1,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 11,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "m6b1q3": {
+     "actcheck": {
+      "right": 5,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 5,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "cae760": {
+     "actcheck": {
+      "right": 6,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 6,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "2t702h": {
+     "actcheck": {
+      "right": 3,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 0,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 3
+     }
+    },
+    "23a2a8": {
+     "actcheck": {
+      "right": 8,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 8,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "46ca7f": {
+     "actcheck": {
+      "right": 7,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 7,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "674b10": {
+     "actcheck": {
+      "right": 5,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 5,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "6a7281": {
+     "actcheck": {
+      "right": 10,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 10,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "5f99a7": {
+     "actcheck": {
+      "right": 7,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 7,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "4e8ab6": {
+     "actcheck": {
+      "right": 8,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 8,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "kb1m8s": {
+     "actcheck": {
+      "right": 5,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 0,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 5
+     }
+    },
+    "5c01ea": {
+     "actcheck": {
+      "right": 7,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 7,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "ff89c9": {
+     "actcheck": {
+      "right": 5,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 2,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 7,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "bc4a75": {
+     "actcheck": {
+      "right": 8,
+      "missed": 1,
+      "false alarm": 1,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 9,
+      "missed": 1,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "b5c3f8": {
+     "actcheck": {
+      "right": 5,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 5,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "bf051a": {
+     "actcheck": {
+      "right": 4,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 4,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "de46e4": {
+     "actcheck": {
+      "right": 11,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 11,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "2779a5": {
+     "actcheck": {
+      "right": 5,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 5,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "bc659a": {
+     "actcheck": {
+      "right": 10,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 10,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "bisz58": {
+     "actcheck": {
+      "right": 5,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 5,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "b4f0c3": {
+     "actcheck": {
+      "right": 7,
+      "missed": 2,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 9,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "24afc2": {
+     "actcheck": {
+      "right": 9,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 9,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "9e45ec": {
+     "actcheck": {
+      "right": 9,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 9,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "78fd32": {
+     "actcheck": {
+      "right": 14,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 14,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "73f2c2": {
+     "actcheck": {
+      "right": 18,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 18,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "a25f45": {
+     "actcheck": {
+      "right": 10,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 10,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "d0f69e": {
+     "actcheck": {
+      "right": 4,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 4,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "6cfa84": {
+     "actcheck": {
+      "right": 6,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 1,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 6,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 1,
+      "silent": 0
+     }
+    },
+    "307n5z": {
+     "actcheck": {
+      "right": 4,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 4,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "akn7bn": {
+     "actcheck": {
+      "right": 3,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 1,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 3,
+      "missed": 0,
+      "false alarm": 1,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "2ee8b8": {
+     "actcheck": {
+      "right": 12,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 12,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 0
+     }
+    },
+    "c4a8a4": {
+     "actcheck": {
+      "right": 1,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 1,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 0,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 2
+     }
+    },
+    "qt1vmo": {
+     "actcheck": {
+      "right": 7,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 4,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 0,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 11
+     }
+    },
+    "b49b2e": {
+     "actcheck": {
+      "right": 0,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 2,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 0,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 2
+     }
+    },
+    "cc0f0a": {
+     "actcheck": {
+      "right": 0,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 7,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 0,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 7
+     }
+    },
+    "aizyf1": {
+     "actcheck": {
+      "right": 1,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 3,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 0,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 4
+     }
+    },
+    "5effbb": {
+     "actcheck": {
+      "right": 1,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 6,
+      "silent": 0
+     },
+     "Axe-core": {
+      "right": 0,
+      "missed": 0,
+      "false alarm": 0,
+      "asked": 0,
+      "silent": 7
+     }
+    }
+   },
+   "lead": {
+    "actcheck": [
+     0.0,
+     0.0
+    ],
+    "@accesslint/core": [
+     10.2,
+     34.6
+    ],
+    "Alfa (semi-automated)": [
+     -4.0,
+     9.5
+    ],
+    "Alfa (fully automated)": [
+     -3.9,
+     9.4
+    ],
+    "Axe-core": [
+     -2.5,
+     7.9
+    ],
+    "Axe DevTools Pro": [
+     -2.6,
+     7.9
+    ],
+    "ember-template-lint": [
+     64.2,
+     83.9
+    ],
+    "Equal Access Accessibility Checker": [
+     5.4,
+     26.5
+    ],
+    "QualWeb": [
+     -2.0,
+     13.9
+    ],
+    "SortSite": [
+     -5.8,
+     -1.0
+    ],
+    "Total Validator (+Browser)": [
+     -4.5,
+     0.9
+    ],
+    "Total Validator": [
+     -2.4,
+     3.7
+    ],
+    "Trusted Tester": [
+     85.0,
+     97.0
+    ],
+    "UsableNet AQA - WCAG 2.2 AA Auto": [
+     2.7,
+     24.4
+    ],
+    "UsableNet AQA - WCAG 2.2 AA Semi-auto": [
+     -1.9,
+     18.0
+    ],
+    "Webmate Accessibility Workbench": [
+     -2.5,
+     12.6
+    ],
+    "Always says it is fine": [
+     27.8,
+     38.7
+    ]
+   },
+   "wrong": [
+    {
+     "rule": "bc4a75",
+     "title": "Passed Example 6",
+     "expected": "passed",
+     "said": "failed",
+     "why": "This menu holds a group with a group in it, where only group or menuitem or menuitemcheckbox or menuitemradio is allowed",
+     "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/bc4a75/51307c16b15d283b9f6ba7e4edc1bb99449f3f37.html"
+    },
+    {
+     "rule": "bc4a75",
+     "title": "Failed Example 10",
+     "expected": "failed",
+     "said": "passed",
+     "why": "This list holds only what it may",
+     "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/bc4a75/8b65672c9aefc4957b09a338eb85ad7dff6e53de.html"
+    },
+    {
+     "rule": "ffd0e9",
+     "title": "Failed Example 8",
+     "expected": "failed",
+     "said": "inapplicable",
+     "why": "",
+     "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/ffd0e9/0bf7d49ddf99066b816fe42e5cd827a15c7ad24d.html"
+    },
+    {
+     "rule": "b4f0c3",
+     "title": "Failed Example 2",
+     "expected": "failed",
+     "said": "passed",
+     "why": "The page can be zoomed to twice its size",
+     "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/b4f0c3/8735b02e59dd802a5a9e9a7ea1934a106d2963eb.html"
+    },
+    {
+     "rule": "b4f0c3",
+     "title": "Failed Example 3",
+     "expected": "failed",
+     "said": "passed",
+     "why": "The page can be zoomed to twice its size",
+     "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/b4f0c3/c94a59f8c3b17d722781af36da3556ff4b418776.html"
+    }
+   ],
+   "unsure": [
+    {
+     "rule": "6cfa84",
+     "title": "Failed Example 6",
+     "expected": "failed",
+     "why": "Not sure (fail): a script on this page changes it, and scripts are not run",
+     "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/6cfa84/9812d828fef2da32081f4c0acce0c58912f071cb.html"
+    },
+    {
+     "rule": "ff89c9",
+     "title": "Passed Example 6",
+     "expected": "passed",
+     "why": "Not sure (does not apply): a script on this page changes it, and scripts are not run",
+     "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/ff89c9/1acc47f25d4931c25fe3efbb676af6fd4e2ee57e.html"
+    },
+    {
+     "rule": "ff89c9",
+     "title": "Failed Example 4",
+     "expected": "failed",
+     "why": "Not sure (does not apply): a script on this page changes it, and scripts are not run",
+     "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/ff89c9/f8e3dbe601969ab54954447e04ae384eb52d7082.html"
+    },
+    {
+     "rule": "akn7bn",
+     "title": "Inapplicable Example 6",
+     "expected": "inapplicable",
+     "why": "Not sure (pass): a script on this page changes it, and scripts are not run",
+     "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/akn7bn/a13349ef619df6256bd52acb8008760c3711f5dd.html"
+    }
+   ]
+  }
+ }
+}

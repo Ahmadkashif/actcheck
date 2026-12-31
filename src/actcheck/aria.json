@@ -1,0 +1,3977 @@
+{
+"attributes": {
+"aria-activedescendant": {
+"global": false,
+"kind": "ID reference",
+"values": []
+},
+"aria-atomic": {
+"global": true,
+"kind": "true/false",
+"values": [
+"false",
+"true"
+]
+},
+"aria-autocomplete": {
+"global": false,
+"kind": "token",
+"values": [
+"inline",
+"list",
+"both",
+"none"
+]
+},
+"aria-busy": {
+"global": true,
+"kind": "true/false",
+"values": [
+"false :",
+"true"
+]
+},
+"aria-checked": {
+"global": false,
+"kind": "tristate",
+"values": [
+"false",
+"mixed",
+"true",
+"undefined"
+]
+},
+"aria-colcount": {
+"global": false,
+"kind": "integer",
+"values": []
+},
+"aria-colindex": {
+"global": false,
+"kind": "integer",
+"values": []
+},
+"aria-colspan": {
+"global": false,
+"kind": "integer",
+"values": []
+},
+"aria-controls": {
+"global": true,
+"kind": "ID reference list",
+"values": []
+},
+"aria-current": {
+"global": true,
+"kind": "token",
+"values": [
+"page",
+"step",
+"location",
+"date",
+"time",
+"true",
+"false"
+]
+},
+"aria-describedby": {
+"global": true,
+"kind": "ID reference list",
+"values": []
+},
+"aria-details": {
+"global": true,
+"kind": "ID reference",
+"values": []
+},
+"aria-disabled": {
+"global": true,
+"kind": "true/false",
+"values": [
+"false",
+"true"
+]
+},
+"aria-dropeffect": {
+"global": true,
+"kind": "token list",
+"values": [
+"copy",
+"execute",
+"link",
+"move",
+"none",
+"popup"
+]
+},
+"aria-errormessage": {
+"global": true,
+"kind": "ID reference",
+"values": []
+},
+"aria-expanded": {
+"global": false,
+"kind": "true/false/undefined",
+"values": [
+"false",
+"true",
+"undefined"
+]
+},
+"aria-flowto": {
+"global": true,
+"kind": "ID reference list",
+"values": []
+},
+"aria-grabbed": {
+"global": true,
+"kind": "true/false/undefined",
+"values": [
+"false",
+"true",
+"undefined"
+]
+},
+"aria-haspopup": {
+"global": true,
+"kind": "token",
+"values": [
+"false",
+"true",
+"menu",
+"listbox",
+"tree",
+"grid",
+"dialog"
+]
+},
+"aria-hidden": {
+"global": true,
+"kind": "true/false/undefined",
+"values": [
+"false",
+"true",
+"undefined"
+]
+},
+"aria-invalid": {
+"global": true,
+"kind": "token",
+"values": [
+"grammar",
+"false",
+"spelling",
+"true"
+]
+},
+"aria-keyshortcuts": {
+"global": true,
+"kind": "string",
+"values": []
+},
+"aria-label": {
+"global": true,
+"kind": "string",
+"values": []
+},
+"aria-labelledby": {
+"global": true,
+"kind": "ID reference list",
+"values": []
+},
+"aria-level": {
+"global": false,
+"kind": "integer",
+"values": []
+},
+"aria-live": {
+"global": true,
+"kind": "token",
+"values": [
+"assertive",
+"off",
+"polite"
+]
+},
+"aria-modal": {
+"global": false,
+"kind": "true/false",
+"values": [
+"false",
+"true"
+]
+},
+"aria-multiline": {
+"global": false,
+"kind": "true/false",
+"values": [
+"false",
+"true"
+]
+},
+"aria-multiselectable": {
+"global": false,
+"kind": "true/false",
+"values": [
+"false",
+"true"
+]
+},
+"aria-orientation": {
+"global": false,
+"kind": "token",
+"values": [
+"horizontal",
+"undefined",
+"vertical"
+]
+},
+"aria-owns": {
+"global": true,
+"kind": "ID reference list",
+"values": []
+},
+"aria-placeholder": {
+"global": false,
+"kind": "string",
+"values": []
+},
+"aria-posinset": {
+"global": false,
+"kind": "integer",
+"values": []
+},
+"aria-pressed": {
+"global": false,
+"kind": "tristate",
+"values": [
+"false",
+"mixed",
+"true",
+"undefined"
+]
+},
+"aria-readonly": {
+"global": false,
+"kind": "true/false",
+"values": [
+"false",
+"true"
+]
+},
+"aria-relevant": {
+"global": true,
+"kind": "token list",
+"values": [
+"additions",
+"additions text",
+"all",
+"removals",
+"text"
+]
+},
+"aria-required": {
+"global": false,
+"kind": "true/false",
+"values": [
+"false",
+"true"
+]
+},
+"aria-roledescription": {
+"global": true,
+"kind": "string",
+"values": []
+},
+"aria-rowcount": {
+"global": false,
+"kind": "integer",
+"values": []
+},
+"aria-rowindex": {
+"global": false,
+"kind": "integer",
+"values": []
+},
+"aria-rowspan": {
+"global": false,
+"kind": "integer",
+"values": []
+},
+"aria-selected": {
+"global": false,
+"kind": "true/false/undefined",
+"values": [
+"false",
+"true",
+"undefined"
+]
+},
+"aria-setsize": {
+"global": false,
+"kind": "integer",
+"values": []
+},
+"aria-sort": {
+"global": false,
+"kind": "token",
+"values": [
+"ascending",
+"descending",
+"none",
+"other"
+]
+},
+"aria-valuemax": {
+"global": false,
+"kind": "number",
+"values": []
+},
+"aria-valuemin": {
+"global": false,
+"kind": "number",
+"values": []
+},
+"aria-valuenow": {
+"global": false,
+"kind": "number",
+"values": []
+},
+"aria-valuetext": {
+"global": false,
+"kind": "string",
+"values": []
+}
+},
+"roles": {
+"alert": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"section"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"alertdialog": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"alert",
+"dialog"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-modal",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"application": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"structure"
+],
+"props": [
+"aria-activedescendant",
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-expanded",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"article": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"document"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-posinset",
+"aria-relevant",
+"aria-roledescription",
+"aria-setsize"
+]
+},
+"banner": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"landmark"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"blockquote": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"section"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"button": {
+"abstract": false,
+"banned": [],
+"flat": true,
+"from_content": true,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"command"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-expanded",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-pressed",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"caption": {
+"abstract": false,
+"banned": [
+"aria-label",
+"aria-labelledby"
+],
+"flat": false,
+"from_content": false,
+"inside": [
+"figure",
+"grid",
+"table",
+"treegrid"
+],
+"needs": [],
+"owns": {},
+"parents": [
+"section"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"cell": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": true,
+"inside": [
+"row"
+],
+"needs": [],
+"owns": {},
+"parents": [
+"section"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-colindex",
+"aria-colspan",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription",
+"aria-rowindex",
+"aria-rowspan"
+]
+},
+"checkbox": {
+"abstract": false,
+"banned": [],
+"flat": true,
+"from_content": true,
+"inside": [],
+"needs": [
+"aria-checked"
+],
+"owns": {},
+"parents": [
+"input"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-checked",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-expanded",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-readonly",
+"aria-relevant",
+"aria-required",
+"aria-roledescription"
+]
+},
+"code": {
+"abstract": false,
+"banned": [
+"aria-label",
+"aria-labelledby"
+],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"section"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"columnheader": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": true,
+"inside": [
+"row"
+],
+"needs": [],
+"owns": {},
+"parents": [
+"cell",
+"gridcell",
+"sectionhead"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-colindex",
+"aria-colspan",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-expanded",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-readonly",
+"aria-relevant",
+"aria-required",
+"aria-roledescription",
+"aria-rowindex",
+"aria-rowspan",
+"aria-selected",
+"aria-sort"
+]
+},
+"combobox": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [
+"aria-controls",
+"aria-expanded"
+],
+"owns": {},
+"parents": [
+"input"
+],
+"props": [
+"aria-activedescendant",
+"aria-atomic",
+"aria-autocomplete",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-expanded",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-readonly",
+"aria-relevant",
+"aria-required",
+"aria-roledescription"
+]
+},
+"command": {
+"abstract": true,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"widget"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"complementary": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"landmark"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"composite": {
+"abstract": true,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"widget"
+],
+"props": [
+"aria-activedescendant",
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"contentinfo": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"landmark"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"definition": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"section"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"deletion": {
+"abstract": false,
+"banned": [
+"aria-label",
+"aria-labelledby"
+],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"section"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"dialog": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"window"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-modal",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"directory": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"list"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"document": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"structure"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"emphasis": {
+"abstract": false,
+"banned": [
+"aria-label",
+"aria-labelledby"
+],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"section"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"feed": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {
+"article": []
+},
+"parents": [
+"list"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"figure": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"section"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"form": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"landmark"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"generic": {
+"abstract": false,
+"banned": [
+"aria-label",
+"aria-labelledby",
+"aria-roledescription"
+],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"structure"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-live",
+"aria-owns",
+"aria-relevant"
+]
+},
+"grid": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {
+"row": [],
+"rowgroup": [
+"row"
+]
+},
+"parents": [
+"composite",
+"table"
+],
+"props": [
+"aria-activedescendant",
+"aria-atomic",
+"aria-busy",
+"aria-colcount",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-multiselectable",
+"aria-owns",
+"aria-readonly",
+"aria-relevant",
+"aria-roledescription",
+"aria-rowcount"
+]
+},
+"gridcell": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": true,
+"inside": [
+"row"
+],
+"needs": [],
+"owns": {},
+"parents": [
+"cell",
+"widget"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-colindex",
+"aria-colspan",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-expanded",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-readonly",
+"aria-relevant",
+"aria-required",
+"aria-roledescription",
+"aria-rowindex",
+"aria-rowspan",
+"aria-selected"
+]
+},
+"group": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"section"
+],
+"props": [
+"aria-activedescendant",
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"heading": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": true,
+"inside": [],
+"needs": [
+"aria-level"
+],
+"owns": {},
+"parents": [
+"sectionhead"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-level",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"img": {
+"abstract": false,
+"banned": [],
+"flat": true,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"section"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"input": {
+"abstract": true,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"widget"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"insertion": {
+"abstract": false,
+"banned": [
+"aria-label",
+"aria-labelledby"
+],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"section"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"landmark": {
+"abstract": true,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"section"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"link": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": true,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"command"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-expanded",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"list": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {
+"listitem": []
+},
+"parents": [
+"section"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"listbox": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {
+"group": [
+"option"
+],
+"option": []
+},
+"parents": [
+"select"
+],
+"props": [
+"aria-activedescendant",
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-expanded",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-multiselectable",
+"aria-orientation",
+"aria-owns",
+"aria-readonly",
+"aria-relevant",
+"aria-required",
+"aria-roledescription"
+]
+},
+"listitem": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [
+"directory",
+"list"
+],
+"needs": [],
+"owns": {},
+"parents": [
+"section"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-level",
+"aria-live",
+"aria-owns",
+"aria-posinset",
+"aria-relevant",
+"aria-roledescription",
+"aria-setsize"
+]
+},
+"log": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"section"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"main": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"landmark"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"marquee": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"section"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"math": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"section"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"menu": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {
+"group": [
+"menuitem",
+"menuitemradio",
+"menuitemcheckbox"
+],
+"menuitem": [],
+"menuitemcheckbox": [],
+"menuitemradio": []
+},
+"parents": [
+"select"
+],
+"props": [
+"aria-activedescendant",
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-orientation",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"menubar": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {
+"group": [
+"menuitem",
+"menuitemradio",
+"menuitemcheckbox"
+],
+"menuitem": [],
+"menuitemcheckbox": [],
+"menuitemradio": []
+},
+"parents": [
+"menu"
+],
+"props": [
+"aria-activedescendant",
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-orientation",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"menuitem": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": true,
+"inside": [
+"group",
+"menu",
+"menubar"
+],
+"needs": [],
+"owns": {},
+"parents": [
+"command"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-expanded",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-posinset",
+"aria-relevant",
+"aria-roledescription",
+"aria-setsize"
+]
+},
+"menuitemcheckbox": {
+"abstract": false,
+"banned": [],
+"flat": true,
+"from_content": true,
+"inside": [
+"group",
+"menu",
+"menubar"
+],
+"needs": [
+"aria-checked"
+],
+"owns": {},
+"parents": [
+"menuitem"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-checked",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-expanded",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-posinset",
+"aria-relevant",
+"aria-roledescription",
+"aria-setsize"
+]
+},
+"menuitemradio": {
+"abstract": false,
+"banned": [],
+"flat": true,
+"from_content": true,
+"inside": [
+"group",
+"menu",
+"menubar"
+],
+"needs": [],
+"owns": {},
+"parents": [
+"menuitemcheckbox"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-checked",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-expanded",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-posinset",
+"aria-relevant",
+"aria-roledescription",
+"aria-setsize"
+]
+},
+"meter": {
+"abstract": false,
+"banned": [],
+"flat": true,
+"from_content": false,
+"inside": [],
+"needs": [
+"aria-valuenow"
+],
+"owns": {},
+"parents": [
+"range"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription",
+"aria-valuemax",
+"aria-valuemin",
+"aria-valuenow",
+"aria-valuetext"
+]
+},
+"navigation": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"landmark"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"none": {
+"abstract": false,
+"banned": [
+"aria-label",
+"aria-labelledby"
+],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"structure"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"note": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"section"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"option": {
+"abstract": false,
+"banned": [],
+"flat": true,
+"from_content": true,
+"inside": [
+"group",
+"listbox"
+],
+"needs": [],
+"owns": {},
+"parents": [
+"input"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-checked",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-posinset",
+"aria-relevant",
+"aria-roledescription",
+"aria-selected",
+"aria-setsize"
+]
+},
+"paragraph": {
+"abstract": false,
+"banned": [
+"aria-label",
+"aria-labelledby"
+],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"section"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"presentation": {
+"abstract": false,
+"banned": [
+"aria-label",
+"aria-labelledby"
+],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"structure"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"progressbar": {
+"abstract": false,
+"banned": [],
+"flat": true,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"range",
+"widget"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription",
+"aria-valuemax",
+"aria-valuemin",
+"aria-valuenow",
+"aria-valuetext"
+]
+},
+"radio": {
+"abstract": false,
+"banned": [],
+"flat": true,
+"from_content": true,
+"inside": [],
+"needs": [
+"aria-checked"
+],
+"owns": {},
+"parents": [
+"input"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-checked",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-posinset",
+"aria-relevant",
+"aria-roledescription",
+"aria-setsize"
+]
+},
+"radiogroup": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {
+"radio": []
+},
+"parents": [
+"select"
+],
+"props": [
+"aria-activedescendant",
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-orientation",
+"aria-owns",
+"aria-readonly",
+"aria-relevant",
+"aria-required",
+"aria-roledescription"
+]
+},
+"range": {
+"abstract": true,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"structure"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription",
+"aria-valuemax",
+"aria-valuemin",
+"aria-valuenow",
+"aria-valuetext"
+]
+},
+"region": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"landmark"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"roletype": {
+"abstract": true,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"row": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": true,
+"inside": [
+"grid",
+"rowgroup",
+"table",
+"treegrid"
+],
+"needs": [],
+"owns": {
+"cell": [],
+"columnheader": [],
+"gridcell": [],
+"rowheader": []
+},
+"parents": [
+"group",
+"widget"
+],
+"props": [
+"aria-activedescendant",
+"aria-atomic",
+"aria-busy",
+"aria-colindex",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-expanded",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-level",
+"aria-live",
+"aria-owns",
+"aria-posinset",
+"aria-relevant",
+"aria-roledescription",
+"aria-rowindex",
+"aria-selected",
+"aria-setsize"
+]
+},
+"rowgroup": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [
+"grid",
+"table",
+"treegrid"
+],
+"needs": [],
+"owns": {
+"row": []
+},
+"parents": [
+"structure"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"rowheader": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": true,
+"inside": [
+"row"
+],
+"needs": [],
+"owns": {},
+"parents": [
+"cell",
+"gridcell",
+"sectionhead"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-colindex",
+"aria-colspan",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-expanded",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-readonly",
+"aria-relevant",
+"aria-required",
+"aria-roledescription",
+"aria-rowindex",
+"aria-rowspan",
+"aria-selected",
+"aria-sort"
+]
+},
+"scrollbar": {
+"abstract": false,
+"banned": [],
+"flat": true,
+"from_content": false,
+"inside": [],
+"needs": [
+"aria-controls",
+"aria-valuenow"
+],
+"owns": {},
+"parents": [
+"range",
+"widget"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-orientation",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription",
+"aria-valuemax",
+"aria-valuemin",
+"aria-valuenow",
+"aria-valuetext"
+]
+},
+"search": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"landmark"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"searchbox": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"textbox"
+],
+"props": [
+"aria-activedescendant",
+"aria-atomic",
+"aria-autocomplete",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-multiline",
+"aria-owns",
+"aria-placeholder",
+"aria-readonly",
+"aria-relevant",
+"aria-required",
+"aria-roledescription"
+]
+},
+"section": {
+"abstract": true,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"structure"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"sectionhead": {
+"abstract": true,
+"banned": [],
+"flat": false,
+"from_content": true,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"structure"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"select": {
+"abstract": true,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"composite",
+"group"
+],
+"props": [
+"aria-activedescendant",
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-orientation",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"separator": {
+"abstract": false,
+"banned": [],
+"flat": true,
+"from_content": false,
+"inside": [],
+"needs": [
+"aria-valuenow"
+],
+"owns": {},
+"parents": [
+"structure",
+"if",
+"not",
+"focusable",
+"widget",
+"if",
+"focusable"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-orientation",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription",
+"aria-valuemax",
+"aria-valuemin",
+"aria-valuenow",
+"aria-valuetext"
+]
+},
+"slider": {
+"abstract": false,
+"banned": [],
+"flat": true,
+"from_content": false,
+"inside": [],
+"needs": [
+"aria-valuenow"
+],
+"owns": {},
+"parents": [
+"input",
+"range"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-orientation",
+"aria-owns",
+"aria-readonly",
+"aria-relevant",
+"aria-roledescription",
+"aria-valuemax",
+"aria-valuemin",
+"aria-valuenow",
+"aria-valuetext"
+]
+},
+"spinbutton": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"composite",
+"input",
+"range"
+],
+"props": [
+"aria-activedescendant",
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-readonly",
+"aria-relevant",
+"aria-required",
+"aria-roledescription",
+"aria-valuemax",
+"aria-valuemin",
+"aria-valuenow",
+"aria-valuetext"
+]
+},
+"status": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"section"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"strong": {
+"abstract": false,
+"banned": [
+"aria-label",
+"aria-labelledby"
+],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"section"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"structure": {
+"abstract": true,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"roletype"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"subscript": {
+"abstract": false,
+"banned": [
+"aria-label",
+"aria-labelledby"
+],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"section"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"superscript": {
+"abstract": false,
+"banned": [
+"aria-label",
+"aria-labelledby"
+],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"section"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"switch": {
+"abstract": false,
+"banned": [],
+"flat": true,
+"from_content": true,
+"inside": [],
+"needs": [
+"aria-checked"
+],
+"owns": {},
+"parents": [
+"checkbox"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-checked",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-expanded",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-readonly",
+"aria-relevant",
+"aria-required",
+"aria-roledescription"
+]
+},
+"tab": {
+"abstract": false,
+"banned": [],
+"flat": true,
+"from_content": true,
+"inside": [
+"tablist"
+],
+"needs": [],
+"owns": {},
+"parents": [
+"sectionhead",
+"widget"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-expanded",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-posinset",
+"aria-relevant",
+"aria-roledescription",
+"aria-selected",
+"aria-setsize"
+]
+},
+"table": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {
+"row": [],
+"rowgroup": [
+"row"
+]
+},
+"parents": [
+"section"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-colcount",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription",
+"aria-rowcount"
+]
+},
+"tablist": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {
+"tab": []
+},
+"parents": [
+"composite"
+],
+"props": [
+"aria-activedescendant",
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-multiselectable",
+"aria-orientation",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"tabpanel": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"section"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"term": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"section"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"textbox": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"input"
+],
+"props": [
+"aria-activedescendant",
+"aria-atomic",
+"aria-autocomplete",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-multiline",
+"aria-owns",
+"aria-placeholder",
+"aria-readonly",
+"aria-relevant",
+"aria-required",
+"aria-roledescription"
+]
+},
+"time": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"section"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"timer": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"status"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"toolbar": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"group"
+],
+"props": [
+"aria-activedescendant",
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-orientation",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"tooltip": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": true,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"section"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"tree": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {
+"group": [
+"treeitem"
+],
+"treeitem": []
+},
+"parents": [
+"select"
+],
+"props": [
+"aria-activedescendant",
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-multiselectable",
+"aria-orientation",
+"aria-owns",
+"aria-relevant",
+"aria-required",
+"aria-roledescription"
+]
+},
+"treegrid": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {
+"row": [],
+"rowgroup": [
+"row"
+]
+},
+"parents": [
+"grid",
+"tree"
+],
+"props": [
+"aria-activedescendant",
+"aria-atomic",
+"aria-busy",
+"aria-colcount",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-multiselectable",
+"aria-orientation",
+"aria-owns",
+"aria-readonly",
+"aria-relevant",
+"aria-required",
+"aria-roledescription",
+"aria-rowcount"
+]
+},
+"treeitem": {
+"abstract": false,
+"banned": [],
+"flat": false,
+"from_content": true,
+"inside": [
+"group",
+"tree"
+],
+"needs": [],
+"owns": {},
+"parents": [
+"listitem",
+"option"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-checked",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-expanded",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-level",
+"aria-live",
+"aria-owns",
+"aria-posinset",
+"aria-relevant",
+"aria-roledescription",
+"aria-selected",
+"aria-setsize"
+]
+},
+"widget": {
+"abstract": true,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"roletype"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+},
+"window": {
+"abstract": true,
+"banned": [],
+"flat": false,
+"from_content": false,
+"inside": [],
+"needs": [],
+"owns": {},
+"parents": [
+"roletype"
+],
+"props": [
+"aria-atomic",
+"aria-busy",
+"aria-controls",
+"aria-current",
+"aria-describedby",
+"aria-details",
+"aria-disabled",
+"aria-dropeffect",
+"aria-errormessage",
+"aria-flowto",
+"aria-grabbed",
+"aria-haspopup",
+"aria-hidden",
+"aria-invalid",
+"aria-keyshortcuts",
+"aria-label",
+"aria-labelledby",
+"aria-live",
+"aria-modal",
+"aria-owns",
+"aria-relevant",
+"aria-roledescription"
+]
+}
+}
+}

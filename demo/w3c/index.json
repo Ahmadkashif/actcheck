@@ -1,0 +1,60 @@
+[
+ {
+  "rule": "307n5z",
+  "title": "Failed Example 2",
+  "expected": "failed",
+  "file": "307n5z-b9f6f775.html",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/307n5z/b9f6f775efc8d7cdc38782087ccc6abaa88babb6.html",
+  "axe": [
+   "failed"
+  ]
+ },
+ {
+  "rule": "6cfa84",
+  "title": "Failed Example 5",
+  "expected": "failed",
+  "file": "6cfa84-9cc94f9f.html",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/6cfa84/9cc94f9f9549ef0c9fc0433e22e4fe59843d1b2a.html",
+  "axe": [
+   "failed"
+  ]
+ },
+ {
+  "rule": "73f2c2",
+  "title": "Failed Example 8",
+  "expected": "failed",
+  "file": "73f2c2-130d7f76.html",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/73f2c2/130d7f761a6a43b896b2f1d0ded311da6a7aebf1.html",
+  "axe": [
+   "failed"
+  ]
+ },
+ {
+  "rule": "aizyf1",
+  "title": "Passed Example 3",
+  "expected": "passed",
+  "file": "aizyf1-2eb4856e.html",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/aizyf1/2eb4856e68c4cf8b3ed55f7d34b08ad4ae8b3fdd.html",
+  "axe": null
+ },
+ {
+  "rule": "b4f0c3",
+  "title": "Failed Example 2",
+  "expected": "failed",
+  "file": "b4f0c3-8735b02e.html",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/b4f0c3/8735b02e59dd802a5a9e9a7ea1934a106d2963eb.html",
+  "axe": [
+   "failed"
+  ]
+ },
+ {
+  "rule": "2ee8b8",
+  "title": "Passed Example 9",
+  "expected": "passed",
+  "file": "2ee8b8-5fccc3aa.html",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/2ee8b8/5fccc3aa980834bf0889dbd79fba656eeb208fe4.html",
+  "axe": [
+   "passed"
+  ]
+ }
+]
